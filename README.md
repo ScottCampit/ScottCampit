@@ -6,7 +6,7 @@
 * Former Head of Technology [@Miraei AI](https://miraei.ai/)
 * Former Co-founder and Chief Technology Officer of [@Couro](https://www.couro.io/)
 * Former Data Scientist I/II at [RaLytics](https://ralytics.com/)
-* Former Life Sciences Management Consultant at [miLEAD](https://www.milead.org/)
+* Former Life Sciences Consultant at [miLEAD](https://www.milead.org/)
 * Former Biomedical Researcher (PhD) at the University of Michigan [@Chandrasekaran Lab](https://systemsbiologylab.org/)
 
 ## Who am I? (short)
